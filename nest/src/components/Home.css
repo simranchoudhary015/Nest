@@ -1,0 +1,238 @@
+
+ul li {
+list-style: none;
+margin-top: 15px;
+
+
+}
+.search{
+    margin-right: 200px;
+}
+.ulist i{
+    color: #253D4E;
+}
+.hs{
+    height: 50px;
+    width: 650px;
+    border-color: #3BB77E;
+   
+}
+ .ulist span{
+color: #7e7e7e;
+}
+.buttonc{
+   height: 100px;
+   width: 250px;
+   background-color: #3BB77E;
+   margin-left: 20px;
+}
+.buttonc:hover{
+   background-color: #198754;
+}
+.buttonc p{
+   margin-right: 80px;
+   margin-top: 5px;
+}
+
+.di i{
+   color: #3BB77E;
+}
+.headphone{
+  margin-top: 20px;
+   
+}
+.he ul{
+   display: flex;
+  
+}
+.he h4{
+   color:#3BB77E;
+   font-weight: bold;
+}
+/* .he{
+   margin-top: 30px;
+   margin-left: 250px;
+} */
+.siden p{
+   /* margin-bottom: 10px; */
+   font-size: 12px;
+}
+.siden ul li{
+   list-style: none;
+   
+}
+
+.sbtn{
+   height: 48px;
+   margin-left: 320px;
+   margin-top: 24px;
+  background-color: #198754;
+  border: #198754;
+}
+.card-title{
+   color: #212529;
+   font-family: "Lato", sans-serif;
+   font-weight: 400;
+}
+.card-text{
+   font-size: 30px;
+   color: #6c757d;
+}
+.form-control{
+   height:50px ;
+}
+.navbar-brand{
+   color: #198754;
+}
+.a{
+   color: #198754;
+}
+
+
+.show{
+   display:block
+}
+
+.hide{
+   display:none
+}
+.sec{
+   width: 100%;
+   gap: 10px;
+}
+.c1{
+   height: 190px;
+   width: 120px;
+}
+.c3{
+   height: 190px;
+   width: 120px;
+}
+.c4{
+   height: 190px;
+   width: 120px;
+}
+.c5{
+   height: 190px;
+   width: 120px;
+}
+.c9{
+   height: 190px;
+   width: 120px;
+}
+.c11{
+   height: 190px;
+   width: 120px;
+}
+.c12{
+   height: 190px;
+   width: 120px;
+}
+.c2{
+   height: 190px;
+   width: 120px;
+}
+.c13{
+   height: 190px;
+   width: 120px;
+}
+.c14{
+   height: 190px;
+   width: 120px;
+}
+.c15{
+   height: 190px;
+   width: 120px;
+}
+.secht h5{
+   font-size: 15px;
+   font-weight: bold;
+}
+.sec p{
+   font-size: 15px;
+}
+.secht{
+margin-bottom: 100px;
+}
+.thir{
+   margin-top: 50px;
+   font-family: "Lato", sans-serif;
+}
+.thir h4{
+   color:#253d4e;
+   transition: transform 0.3s ease;
+
+}
+.thir h4:hover{
+   transform: translateY(-7px);
+
+}
+.thir button{
+   transition: transform 0.3s ease;
+
+}
+.thir button:hover{
+   background-color: #ffc107;
+   border-color: transparent;
+   transform: translateX(10px);
+
+}
+.hea{
+   margin-top: 20px;
+   margin-left: 15px;
+}
+.fo{
+   margin-left:440px ;
+}
+.secondn ul{
+   margin-right:40px;
+}
+
+
+
+@media only screen and (max-width:768px){
+   .menu{
+      display: block;
+      
+   }
+   .secondn{
+      display: block;
+   }
+   .i{
+      margin-right: 200px;
+   }
+   .f{
+      display: none;
+   }
+   .hs{
+      display: none;
+   }
+  .msearch{
+   width: 200px;
+  }
+  .nav{
+   display:none ;
+  }
+  .secn{
+   display: none;
+  }
+  .hea{
+   display:none;
+  }
+}
+@media only screen and (min-width:1200px){
+   .i{
+      display: none;
+   }
+   .secondn{
+      display: none;
+   }
+   .secn{
+      display: block;
+   }
+   .hea{
+      display:block;
+   }
+}
+
+
